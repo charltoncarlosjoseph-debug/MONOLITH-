@@ -1,0 +1,8 @@
+{
+  "name": "Remix MONOLITH — Monochrome Glass Music Player",
+  "description": "Aesthetic iOS black-and-white glass music player with universal song search, live time-synced lyrics, 5-band studio equalizer, queue management, and local audio support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

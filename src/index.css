@@ -1,0 +1,309 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    overscroll-behavior-y: contain;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.smooth-scroll {
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* iOS 27 Liquid Glass Surfaces — Specular Refraction & Crisp Monochrome Contrast */
+.glass-surface {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.84) 0%,
+    rgba(248, 248, 251, 0.72) 100%
+  );
+  backdrop-filter: blur(42px) saturate(185%);
+  -webkit-backdrop-filter: blur(42px) saturate(185%);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.98),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.04),
+    0 24px 56px -22px rgba(0, 0, 0, 0.14);
+}
+
+.dark .glass-surface {
+  background: linear-gradient(
+    180deg,
+    rgba(30, 30, 36, 0.62) 0%,
+    rgba(14, 14, 18, 0.68) 100%
+  );
+  backdrop-filter: blur(44px) saturate(180%);
+  -webkit-backdrop-filter: blur(44px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.04),
+    0 28px 64px -22px rgba(0, 0, 0, 0.82);
+}
+
+.glass-elevated {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.92) 0%,
+    rgba(245, 245, 248, 0.84) 100%
+  );
+  backdrop-filter: blur(54px) saturate(200%);
+  -webkit-backdrop-filter: blur(54px) saturate(200%);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 1),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.05),
+    0 30px 72px -18px rgba(0, 0, 0, 0.22);
+}
+
+.dark .glass-elevated {
+  background: linear-gradient(
+    180deg,
+    rgba(36, 36, 42, 0.76) 0%,
+    rgba(16, 16, 20, 0.84) 100%
+  );
+  backdrop-filter: blur(54px) saturate(190%);
+  -webkit-backdrop-filter: blur(54px) saturate(190%);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.28),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.06),
+    0 32px 80px -18px rgba(0, 0, 0, 0.9);
+}
+
+/* iOS 27 Floating Liquid Glass Capsule Dock */
+.liquid-glass-capsule {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.78) 0%,
+    rgba(242, 242, 247, 0.66) 55%,
+    rgba(255, 255, 255, 0.74) 100%
+  );
+  backdrop-filter: blur(48px) saturate(210%);
+  -webkit-backdrop-filter: blur(48px) saturate(210%);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 1),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.08),
+    0 18px 44px -12px rgba(0, 0, 0, 0.22);
+}
+
+.dark .liquid-glass-capsule {
+  background: linear-gradient(
+    180deg,
+    rgba(44, 44, 52, 0.56) 0%,
+    rgba(18, 18, 22, 0.66) 55%,
+    rgba(30, 30, 36, 0.62) 100%
+  );
+  backdrop-filter: blur(48px) saturate(200%);
+  -webkit-backdrop-filter: blur(48px) saturate(200%);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.36),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.08),
+    0 24px 56px -14px rgba(0, 0, 0, 0.85);
+}
+
+.liquid-glass-button {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.75) 0%,
+    rgba(235, 235, 240, 0.55) 100%
+  );
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(0, 0, 0, 0.09);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 6px 18px -6px rgba(0, 0, 0, 0.14);
+  transition:
+    transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.liquid-glass-button:hover {
+  transform: translateY(-1px);
+}
+
+.liquid-glass-button:active {
+  transform: scale(0.97);
+}
+
+.dark .liquid-glass-button {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.14) 0%,
+    rgba(255, 255, 255, 0.06) 100%
+  );
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.26),
+    0 8px 22px -8px rgba(0, 0, 0, 0.65);
+}
+
+.glass-hairline {
+  border-color: rgba(0, 0, 0, 0.08);
+}
+
+.dark .glass-hairline {
+  border-color: rgba(255, 255, 255, 0.11);
+}
+
+/* Custom sleek monochrome scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 120, 130, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 120, 130, 0.45);
+}
+
+/* Custom range input */
+input[type="range"].glass-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* Monochrome Butterfly Live Wallpaper Animations */
+@keyframes butterfly-drift {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(var(--bf-rot, 0deg));
+  }
+  33% {
+    transform: translate3d(calc(var(--bf-dx, 30px) * 0.55), calc(var(--bf-dy, -24px) * 0.8), 0)
+      rotate(calc(var(--bf-rot, 0deg) + 12deg));
+  }
+  66% {
+    transform: translate3d(var(--bf-dx, 30px), calc(var(--bf-dy, -24px) * 0.35), 0)
+      rotate(calc(var(--bf-rot, 0deg) - 10deg));
+  }
+  100% {
+    transform: translate3d(calc(var(--bf-dx, 30px) * -0.4), var(--bf-dy, -24px), 0)
+      rotate(calc(var(--bf-rot, 0deg) + 6deg));
+  }
+}
+
+@keyframes butterfly-wing {
+  0%,
+  100% {
+    transform: scaleX(1) scaleY(1);
+  }
+  50% {
+    transform: scaleX(0.28) scaleY(1.06);
+  }
+}
+
+@keyframes butterfly-shimmer {
+  0%,
+  100% {
+    opacity: 0.28;
+    filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.15));
+  }
+  50% {
+    opacity: 0.92;
+    filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.65));
+  }
+}
+
+@keyframes butterfly-sparkle {
+  0%,
+  100% {
+    opacity: 0.12;
+    transform: scale(0.75);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.35);
+  }
+}
+
+.butterfly-drift {
+  animation-name: butterfly-drift;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  will-change: transform;
+}
+
+.butterfly-wing {
+  animation-name: butterfly-wing;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  transform-origin: center;
+  will-change: transform;
+}
+
+.butterfly-shimmer {
+  animation-name: butterfly-shimmer;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  will-change: opacity, filter;
+}
+
+.butterfly-sparkle {
+  animation-name: butterfly-sparkle;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+@keyframes quote-enter {
+  0% {
+    opacity: 0.78;
+    transform: translate3d(0, 4px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.quote-enter {
+  animation: quote-enter 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

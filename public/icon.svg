@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="obsidianBg" cx="35%" cy="22%" r="85%">
+      <stop offset="0%" stop-color="#1f1f25" />
+      <stop offset="48%" stop-color="#0b0b0e" />
+      <stop offset="100%" stop-color="#030304" />
+    </radialGradient>
+    <linearGradient id="glassSheen" x1="64" y1="24" x2="360" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="bezelRim" x1="48" y1="36" x2="464" y2="476" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.42" />
+      <stop offset="35%" stop-color="#a1a1aa" stop-opacity="0.16" />
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.24" />
+    </linearGradient>
+    <linearGradient id="chromeRing" x1="112" y1="112" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="28%" stop-color="#d4d4d8" />
+      <stop offset="55%" stop-color="#6b6b76" />
+      <stop offset="82%" stop-color="#e4e4e7" />
+      <stop offset="100%" stop-color="#71717a" />
+    </linearGradient>
+    <radialGradient id="coreDisc" cx="40%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="72%" stop-color="#e4e4e7" />
+      <stop offset="100%" stop-color="#b4b4bd" />
+    </radialGradient>
+    <linearGradient id="innerGroove" x1="140" y1="140" x2="372" y2="372" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.22" />
+    </linearGradient>
+  </defs>
+
+  <!-- Obsidian Squircle Shell -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#obsidianBg)" />
+  <!-- Top Liquid Glass Specular Sheen -->
+  <path d="M128 16 H384 C446 16 496 66 496 128 V192 C390 144 260 132 16 206 V128 C16 66 66 16 128 16 Z" fill="url(#glassSheen)" />
+  <!-- Outer Precision Bezel -->
+  <rect x="17.5" y="17.5" width="477" height="477" rx="110.5" stroke="url(#bezelRim)" stroke-width="3" />
+
+  <!-- Subtle Acoustic Vinyl Grooves -->
+  <circle cx="256" cy="256" r="190" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1.5" />
+  <circle cx="256" cy="256" r="172" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5" />
+
+  <!-- Brushed Titanium Outer Halo Ring -->
+  <circle cx="256" cy="256" r="146" stroke="url(#chromeRing)" stroke-width="14" />
+  <circle cx="256" cy="256" r="126" stroke="url(#innerGroove)" stroke-width="1.5" />
+  <circle cx="256" cy="256" r="106" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5" />
+
+  <!-- Platinum Core Orb -->
+  <circle cx="256" cy="256" r="78" fill="url(#coreDisc)" />
+  <circle cx="256" cy="256" r="77" stroke="#ffffff" stroke-opacity="0.85" stroke-width="2" />
+
+  <!-- Crisp Obsidian Play Emblem -->
+  <path d="M236 218.5C236 214.1 240.8 211.4 244.6 213.7L303.6 250.2C307.1 252.4 307.1 257.6 303.6 259.8L244.6 296.3C240.8 298.6 236 295.9 236 291.5V218.5Z" fill="#070709" />
+
+  <!-- Minimal Acoustic Notch Accent -->
+  <rect x="242" y="388" width="28" height="3.5" rx="1.75" fill="#ffffff" fill-opacity="0.4" />
+</svg>
